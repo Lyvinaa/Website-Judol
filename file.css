@@ -1,0 +1,168 @@
+/* style.css */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(to bottom, #b7d4f6, #d7e6f9);
+    color: #333;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #6fa8dc;
+    padding: 15px 50px;
+    border-radius: 0 0 20px 20px;
+}
+
+nav .logo {
+    font-size: 30px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #003366;
+}
+
+/* HERO SECTION */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 80px;
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.hero-text h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 18px;
+}
+
+.hero-image img {
+    width: 280px;
+}
+
+/* SERVICE SECTION */
+.service-section {
+    text-align: center;
+    padding: 50px 0;
+    background: #e6f0fa;
+    border-radius: 30px;
+    margin: 40px auto;
+    width: 85%;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.service-section h2 {
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    justify-items: center;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 250px;
+    padding: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-weight: 500;
+}
+
+/* ABOUT SECTION */
+.about-section {
+    text-align: center;
+    padding: 50px 0;
+}
+
+.about-section h2 {
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.about-content img {
+    width: 250px;
+    border-radius: 20px;
+}
+
+.about-content p {
+    max-width: 500px;
+    text-align: justify;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* CONTACT SECTION */
+.contact-section {
+    text-align: center;
+    padding: 50px 0;
+    background: #b7d4f6;
+    color: #003366;
+    border-radius: 30px 30px 0 0;
+}
+
+.contact-section h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    font-size: 18px;
+    margin: 10px 0;
+}
